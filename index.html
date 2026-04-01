@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Layla Giovanna | Nossa História</title>
+    <style>
+        /* ========================
+           CSS PREMIUM - PRETO & VERMELHO
+           COM TEXTURA VERMELHA NO FUNDO
+           DESIGN SOFISTICADO
+        ======================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0101;
+            font-family: 'Montserrat', 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            color: #ececec;
+            scroll-behavior: smooth;
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at 30% 40%, #1a0303 0%, #000000 90%);
+            z-index: -2;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                repeating-linear-gradient(45deg, rgba(180, 30, 30, 0.08) 0px, rgba(180, 30, 30, 0.08) 2px, transparent 2px, transparent 12px),
+                repeating-linear-gradient(135deg, rgba(200, 40, 40, 0.05) 0px, rgba(200, 40, 40, 0.05) 1px, transparent 1px, transparent 8px);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .texture-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" opacity="0.15"><path fill="none" stroke="%23aa2e2e" stroke-width="0.3" d="M0 0 L200 200 M200 0 L0 200 M50 0 L50 200 M100 0 L100 200 M150 0 L150 200 M0 50 L200 50 M0 100 L200 100 M0 150 L200 150"/><circle cx="100" cy="100" r="40" stroke="%23aa2e2e" stroke-width="0.2" fill="none"/><circle cx="100" cy="100" r="70" stroke="%23aa2e2e" stroke-width="0.15" fill="none"/></svg>');
+            background-repeat: repeat;
+            background-size: 40px 40px;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.2;
+        }
+
+        .wrapper {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem 2rem 3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-section {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .hero-title {
+            font-size: 4.2rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #FFFFFF 20%, #FF3A3A 70%, #B00000 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.4));
+            position: relative;
+            display: inline-block;
+            padding: 0 1.5rem;
+        }
+
+        .hero-title::before,
+        .hero-title::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            width: 40px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ff3a3a, transparent);
+        }
+
+        .hero-title::before {
+            right: 100%;
+            margin-right: 1rem;
+        }
+
+        .hero-title::after {
+            left: 100%;
+            margin-left: 1rem;
+        }
+
+        .hero-decoration {
+            margin-top: 0.8rem;
+            display: flex;
+            justify-content: center;
+            gap: 0.8rem;
+            align-items: center;
+        }
+
+        .hero-decoration .line {
+            width: 50px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ff5e5e, #ff5e5e, transparent);
+        }
+
+        .hero-decoration .dot {
+            width: 4px;
+            height: 4px;
+            background: #ff5e5e;
+            border-radius: 50%;
+            opacity: 0.7;
+        }
+
+        .hero-sub {
+            font-size: 1rem;
+            font-weight: 300;
+            letter-spacing: 4px;
+            color: #ff8a8a;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(255, 60, 60, 0.4);
+            display: inline-block;
+            padding-bottom: 0.6rem;
+        }
+
+        .date-anniversary {
+            margin-top: 1.2rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .date-chip {
+            background: rgba(20, 0, 0, 0.7);
+            backdrop-filter: blur(8px);
+            padding: 0.5rem 1.5rem;
+            border-radius: 60px;
+            border: 1px solid #c72a2a;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #ffbcbc;
+        }
+
+        .time-main-card {
+            background: linear-gradient(145deg, #0a0202, #010000);
+            border-radius: 3rem;
+            border: 1px solid rgba(255, 40, 40, 0.6);
+            box-shadow: 0 30px 40px -20px rgba(255, 0, 0, 0.3), inset 0 1px 0 rgba(255,255,255,0.05);
+            padding: 2rem 1.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .time-main-card::before,
+        .time-main-card::after {
+            content: "";
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            border-color: #ff3a3a;
+            border-style: solid;
+            border-width: 0;
+        }
+
+        .time-main-card::before {
+            top: 15px;
+            left: 15px;
+            border-top-width: 2px;
+            border-left-width: 2px;
+        }
+
+        .time-main-card::after {
+            bottom: 15px;
+            right: 15px;
+            border-bottom-width: 2px;
+            border-right-width: 2px;
+        }
+
+        .corner-decoration {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 30px;
+            height: 30px;
+            border-top-width: 2px;
+            border-right-width: 2px;
+            border-color: #ff3a3a;
+            border-style: solid;
+        }
+
+        .corner-decoration-bottom {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+            width: 30px;
+            height: 30px;
+            border-bottom-width: 2px;
+            border-left-width: 2px;
+            border-color: #ff3a3a;
+            border-style: solid;
+        }
+
+        .section-badge {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 600;
+            color: #ff5555;
+            background: rgba(255, 0, 0, 0.1);
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            margin-bottom: 1.5rem;
+        }
+
+        .together-big-title {
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: #f0f0f0;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+            padding: 0 1rem;
+        }
+
+        .together-big-title::before,
+        .together-big-title::after {
+            content: "✦";
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #ff5e5e;
+            font-size: 1.2rem;
+            opacity: 0.6;
+        }
+
+        .together-big-title::before {
+            left: -20px;
+        }
+
+        .together-big-title::after {
+            right: -20px;
+        }
+
+        .together-big-title span {
+            color: #ff3a3a;
+            font-weight: 700;
+            border-bottom: 2px solid #ff3a3a;
+        }
+
+        .grand-timer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .timer-block {
+            background: #0c0303;
+            border-radius: 2rem;
+            padding: 1rem 1.8rem;
+            min-width: 130px;
+            border-bottom: 3px solid #ff2a2a;
+            transition: all 0.2s ease;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        .timer-block::before {
+            content: "";
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            width: 8px;
+            height: 8px;
+            border-top: 1px solid #ff5e5e;
+            border-left: 1px solid #ff5e5e;
+            opacity: 0.5;
+        }
+
+        .timer-number {
+            font-size: 4rem;
+            font-weight: 800;
+            font-family: 'Montserrat', monospace;
+            background: linear-gradient(135deg, #fff, #ff6a6a);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1;
+        }
+
+        .timer-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #b77b7b;
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        .extra-stats {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px dashed rgba(255, 60, 60, 0.3);
+        }
+
+        .stat-pill {
+            background: #0f0505;
+            border-radius: 2rem;
+            padding: 0.6rem 1.5rem;
+            display: inline-flex;
+            gap: 0.8rem;
+            align-items: baseline;
+            border: 1px solid #3a1212;
+        }
+
+        .stat-pill .value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ff6b6b;
+        }
+
+        .stat-pill .label {
+            font-size: 0.75rem;
+            color: #b0a0a0;
+            letter-spacing: 1px;
+        }
+
+        .gallery-section {
+            margin: 3rem 0 2.5rem;
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .gallery-header h3 {
+            font-size: 2rem;
+            font-weight: 500;
+            letter-spacing: -0.3px;
+            color: #ffcdcd;
+        }
+
+        .gallery-header p {
+            color: #9a6e6e;
+            font-size: 0.85rem;
+            margin-top: 0.3rem;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.8rem;
+            margin-top: 1.5rem;
+        }
+
+        .photo-card {
+            background: rgba(10, 2, 2, 0.7);
+            backdrop-filter: blur(4px);
+            border-radius: 1.8rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 60, 60, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            cursor: pointer;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-6px);
+            border-color: #ff3a3a;
+            box-shadow: 0 20px 30px -8px rgba(255, 0, 0, 0.4);
+        }
+
+        .photo-frame {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background: linear-gradient(145deg, #1a0808, #080101);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
+
+        .photo-card:hover .photo-frame img {
+            transform: scale(1.03);
+        }
+
+        .upload-btn {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            border: 1px solid #ff3a3a;
+            border-radius: 30px;
+            padding: 5px 10px;
+            font-size: 0.7rem;
+            color: #ffaaaa;
+            cursor: pointer;
+            transition: all 0.2s;
+            z-index: 10;
+            backdrop-filter: blur(4px);
+            font-family: inherit;
+        }
+
+        .upload-btn:hover {
+            background: #ff3a3a;
+            color: #000;
+        }
+
+        .photo-caption {
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 500;
+            background: #0c0303cc;
+            color: #e0b4b4;
+            letter-spacing: 0.5px;
+            border-top: 1px solid #2f1212;
+        }
+
+        /* CARD INTERATIVO - CLIQUE AQUI */
+        .secret-card-section {
+            margin: 2.5rem 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .secret-card {
+            background: linear-gradient(145deg, #1a0505, #080101);
+            border-radius: 2rem;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255, 60, 60, 0.5);
+            transition: all 0.3s;
+            cursor: pointer;
+            max-width: 500px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .secret-card:hover {
+            border-color: #ff3a3a;
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(255, 60, 60, 0.3);
+        }
+
+        .click-hint {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #ffaaaa;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+        }
+
+        .click-hint::before,
+        .click-hint::after {
+            content: "✦";
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #ff5e5e;
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .click-hint::before {
+            left: -25px;
+        }
+
+        .click-hint::after {
+            right: -25px;
+        }
+
+        .secret-message {
+            display: none;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 60, 60, 0.4);
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #f0d0d0;
+            text-align: left;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .secret-message.show {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .love-message {
+            background: rgba(0, 0, 0, 0.65);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 2.5rem 0;
+            border-left: 4px solid #ff2a2a;
+            border-right: 1px solid rgba(255, 50, 50, 0.2);
+            text-align: center;
+        }
+
+        .love-message p {
+            font-size: 1.3rem;
+            font-weight: 400;
+            line-height: 1.5;
+            color: #f2e6e6;
+        }
+
+        .love-message .signature {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            color: #ff7b7b;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #5a3a3a;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 0, 0, 0.2);
+        }
+
+        .placeholder-icon {
+            font-size: 3rem;
+            color: #ff5e5e;
+            opacity: 0.5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .info-box {
+            background: rgba(255, 50, 50, 0.1);
+            border: 1px solid #ff3a3a;
+            border-radius: 1rem;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .quotes-section {
+            margin: 2rem 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .quote-card {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            text-align: center;
+            border: 1px solid rgba(255, 60, 60, 0.3);
+            transition: all 0.3s;
+        }
+
+        .quote-card:hover {
+            border-color: #ff3a3a;
+            background: rgba(255, 50, 50, 0.05);
+        }
+
+        .quote-text {
+            font-size: 0.95rem;
+            font-style: italic;
+            color: #ffcdcd;
+            line-height: 1.5;
+        }
+
+        .quote-author {
+            margin-top: 0.8rem;
+            font-size: 0.7rem;
+            color: #ff7b7b;
+            letter-spacing: 1px;
+        }
+
+        .milestones-section {
+            margin: 2.5rem 0;
+        }
+
+        .milestones-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .milestone {
+            background: linear-gradient(135deg, #1a0505, #080101);
+            border-radius: 2rem;
+            padding: 1rem 1.8rem;
+            text-align: center;
+            border: 1px solid rgba(255, 60, 60, 0.4);
+            min-width: 140px;
+        }
+
+        .milestone-date {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #ff6b6b;
+        }
+
+        .milestone-desc {
+            font-size: 0.75rem;
+            color: #b77b7b;
+            margin-top: 0.3rem;
+        }
+
+        .future-message {
+            background: linear-gradient(145deg, #0f0303, #030000);
+            border-radius: 2rem;
+            padding: 1.8rem;
+            margin: 2rem 0;
+            text-align: center;
+            border: 1px solid rgba(255, 60, 60, 0.4);
+        }
+
+        .future-message h4 {
+            color: #ff6b6b;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+
+        .future-message p {
+            color: #d4a5a5;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .decorative-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .divider-line {
+            width: 80px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ff3a3a, transparent);
+        }
+
+        .divider-dot {
+            width: 6px;
+            height: 6px;
+            background: #ff3a3a;
+            border-radius: 50%;
+        }
+
+        @media (max-width: 750px) {
+            .wrapper {
+                padding: 1.2rem;
+            }
+            .hero-title {
+                font-size: 2.4rem;
+            }
+            .hero-title::before,
+            .hero-title::after {
+                width: 20px;
+            }
+            .together-big-title::before,
+            .together-big-title::after {
+                display: none;
+            }
+            .timer-number {
+                font-size: 2.5rem;
+            }
+            .timer-block {
+                min-width: 90px;
+                padding: 0.8rem 1rem;
+            }
+            .stat-pill .value {
+                font-size: 1.4rem;
+            }
+            .love-message p {
+                font-size: 1rem;
+            }
+            .photo-grid {
+                gap: 1rem;
+            }
+            .quote-text {
+                font-size: 0.85rem;
+            }
+            .secret-message {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="texture-overlay"></div>
+
+<div class="wrapper">
+    <div class="hero-section">
+        <h1 class="hero-title">LAYLA GIOVANNA</h1>
+        <div class="hero-decoration">
+            <div class="line"></div>
+            <div class="dot"></div>
+            <div class="line"></div>
+        </div>
+        <div class="hero-sub">Para o amor da minha vida</div>
+        <div class="date-anniversary">
+            <div class="date-chip">aniversário 18 de abril</div>
+            <div class="date-chip">desde julho de 2024</div>
+        </div>
+    </div>
+
+    <div class="time-main-card">
+        <div class="corner-decoration"></div>
+        <div class="corner-decoration-bottom"></div>
+        <div class="section-badge">NOSSA LINHA DO TEMPO</div>
+        <div class="together-big-title">
+            <span>✦</span> Cronômetro do nosso tempo <span>✦</span>
+        </div>
+        <div class="grand-timer" id="mainTimer">
+            <div class="timer-block">
+                <div class="timer-number" id="relDays">0</div>
+                <div class="timer-label">dias</div>
+            </div>
+            <div class="timer-block">
+                <div class="timer-number" id="relHours">0</div>
+                <div class="timer-label">horas</div>
+            </div>
+            <div class="timer-block">
+                <div class="timer-number" id="relMinutes">0</div>
+                <div class="timer-label">minutos</div>
+            </div>
+            <div class="timer-block">
+                <div class="timer-number" id="relSeconds">0</div>
+                <div class="timer-label">segundos</div>
+            </div>
+        </div>
+        <div class="extra-stats">
+            <div class="stat-pill">
+                <span class="value" id="totalMonthsSpan">--</span>
+                <span class="label">meses juntos</span>
+            </div>
+            <div class="stat-pill">
+                <span class="value" id="totalWeeksSpan">--</span>
+                <span class="label">semanas</span>
+            </div>
+            <div class="stat-pill">
+                <span class="value" id="totalHoursFull">--</span>
+                <span class="label">horas totais</span>
+            </div>
+        </div>
+        <div style="margin-top: 1rem; font-size: 0.8rem; color:#b78686;">
+            celebrando cada instante desde julho de 2024
+        </div>
+    </div>
+
+    <div class="quotes-section">
+        <div class="quote-card">
+            <div class="quote-text">"O amor não se vê com os olhos, mas com o coração."</div>
+            <div class="quote-author">— William Shakespeare</div>
+        </div>
+        <div class="quote-card">
+            <div class="quote-text">"Você é a razão do meu sorriso todos os dias."</div>
+            <div class="quote-author">— Para você</div>
+        </div>
+        <div class="quote-card">
+            <div class="quote-text">"Te encontrar foi o melhor acaso que a vida me deu."</div>
+            <div class="quote-author">— Nosso destino</div>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <strong style="color:#ff6b6b;">📸 NOSSAS MEMÓRIAS</strong><br>
+        Instantes que merecem a eternidade
+    </div>
+
+    <div class="gallery-section">
+        <div class="gallery-header">
+            <h3> Mosaico | Nossas memórias </h3>
+            <p>8 momentos especiais que guardamos no coração</p>
+        </div>
+        <div class="photo-grid" id="photoGrid">
+            <div class="photo-card" data-id="1">
+                <div class="photo-frame" id="frame1">
+                    <img id="img1" src="" alt="Foto 1" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(1)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">nossa sintonia</div>
+            </div>
+            <div class="photo-card" data-id="2">
+                <div class="photo-frame" id="frame2">
+                    <img id="img2" src="" alt="Foto 2" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(2)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">amor em detalhe</div>
+            </div>
+            <div class="photo-card" data-id="3">
+                <div class="photo-frame" id="frame3">
+                    <img id="img3" src="" alt="Foto 3" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(3)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">cúmplices</div>
+            </div>
+            <div class="photo-card" data-id="4">
+                <div class="photo-frame" id="frame4">
+                    <img id="img4" src="" alt="Foto 4" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(4)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">eternidade</div>
+            </div>
+            <div class="photo-card" data-id="5">
+                <div class="photo-frame" id="frame5">
+                    <img id="img5" src="" alt="Foto 5" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(5)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">momentos que aquecem</div>
+            </div>
+            <div class="photo-card" data-id="6">
+                <div class="photo-frame" id="frame6">
+                    <img id="img6" src="" alt="Foto 6" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(6)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">juntos é mais bonito</div>
+            </div>
+            <div class="photo-card" data-id="7">
+                <div class="photo-frame" id="frame7">
+                    <img id="img7" src="" alt="Foto 7" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(7)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">amor sem medidas</div>
+            </div>
+            <div class="photo-card" data-id="8">
+                <div class="photo-frame" id="frame8">
+                    <img id="img8" src="" alt="Foto 8" style="display: none;">
+                    <div class="placeholder-icon">♥</div>
+                    <button class="upload-btn" onclick="uploadImage(8)">ESCOLHER FOTO</button>
+                </div>
+                <div class="photo-caption">para sempre nós</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="milestones-section">
+        <div class="section-badge">NOSSA HISTÓRIA</div>
+        <div class="together-big-title" style="font-size: 1.4rem;">
+            <span>✦</span> marcos que construímos <span>✦</span>
+        </div>
+        <div class="milestones-grid">
+            <div class="milestone">
+                <div class="milestone-date">Julho/2024</div>
+                <div class="milestone-desc">O dia em que tudo começou</div>
+            </div>
+            <div class="milestone">
+                <div class="milestone-date">18/Abril</div>
+                <div class="milestone-desc">Seu aniversário especial</div>
+            </div>
+            <div class="milestone">
+                <div class="milestone-date" id="firstMonthDate">--</div>
+                <div class="milestone-desc">Primeiro mês juntos</div>
+            </div>
+            <div class="milestone">
+                <div class="milestone-date" id="nextMilestone">--</div>
+                <div class="milestone-desc">Próximo marco</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD INTERATIVO - CLIQUE AQUI -->
+    <div class="secret-card-section">
+        <div class="secret-card" id="secretCard">
+            <div class="click-hint">clique aqui</div>
+            <div class="secret-message" id="secretMessage">
+                <!-- COLOQUE SEU TEXTO AQUI -->
+                <p>Layla,</p>
+                <p>Você chegou na minha vida e tudo ganhou cor. Cada dia ao seu lado é um presente que eu não sabia que merecia. Seu sorriso virou meu lugar favorito, sua voz virou a música que eu quero ouvir para sempre.</p>
+                <p>Obrigado por existir. Obrigado por me escolher. Obrigado por ser exatamente quem você é.</p>
+                <p>Eu te amo. Simples assim. Mas também de um jeito tão imenso que palavras nunca vão caber.</p>
+                <p style="margin-top: 1rem; color: #ffaaaa;">— Seu eterno parceiro</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="future-message">
+        <h4>✦ O que o futuro guarda para nós ✦</h4>
+        <p>Mais dias de riso, mais viagens, mais planos, mais versões nossas que ainda vamos descobrir. O melhor ainda está por vir, e quero cada passo ao seu lado.</p>
+    </div>
+
+    <div class="decorative-divider">
+        <div class="divider-line"></div>
+        <div class="divider-dot"></div>
+        <div class="divider-line"></div>
+    </div>
+
+    <div class="love-message">
+        <p>Layla, desde que o destino nos uniu em julho de 2024, cada segundo ao seu lado virou arte. O vermelho da paixão nos guia e o preto da nossa intensidade nos torna únicos. Que este 18 de abril seja só o começo de todos os nossos amanhãs. Você é minha maior inspiração.</p>
+        <div class="signature">— seu eterno parceiro</div>
+    </div>
+
+    <footer>
+        tempo medido em batidas de coração · preto e vermelho: nossa assinatura
+    </footer>
+</div>
+
+<script>
+    const START_DATE = new Date(2024, 6, 1, 0, 0, 0);
+
+    function updateRelationshipCounter() {
+        const now = new Date();
+        const elapsedMs = now - START_DATE;
+        if (elapsedMs < 0) return;
+
+        const totalSecs = Math.floor(elapsedMs / 1000);
+        const totalHoursTotal = Math.floor(totalSecs / 3600);
+        const totalDaysTotal = Math.floor(totalHoursTotal / 24);
+        
+        const remainingSecsInDay = totalSecs % 86400;
+        const hoursComponent = Math.floor(remainingSecsInDay / 3600);
+        const minutesComponent = Math.floor((remainingSecsInDay % 3600) / 60);
+        const secondsComponent = remainingSecsInDay % 60;
+        
+        document.getElementById('relDays').innerText = totalDaysTotal;
+        document.getElementById('relHours').innerText = hoursComponent < 10 ? '0' + hoursComponent : hoursComponent;
+        document.getElementById('relMinutes').innerText = minutesComponent < 10 ? '0' + minutesComponent : minutesComponent;
+        document.getElementById('relSeconds').innerText = secondsComponent < 10 ? '0' + secondsComponent : secondsComponent;
+        
+        let startYear = START_DATE.getFullYear();
+        let startMonth = START_DATE.getMonth();
+        let nowYear = now.getFullYear();
+        let nowMonth = now.getMonth();
+        let monthDiff = (nowYear - startYear) * 12 + (nowMonth - startMonth);
+        if (now.getDate() < START_DATE.getDate()) monthDiff--;
+        const totalMonths = Math.max(0, monthDiff);
+        const totalWeeks = Math.floor(totalDaysTotal / 7);
+        
+        document.getElementById('totalMonthsSpan').innerText = totalMonths;
+        document.getElementById('totalWeeksSpan').innerText = totalWeeks;
+        document.getElementById('totalHoursFull').innerText = totalHoursTotal.toLocaleString();
+        
+        const firstMonthElem = document.getElementById('firstMonthDate');
+        if (firstMonthElem) {
+            firstMonthElem.innerText = `Agosto/2024`;
+        }
+        
+        const nextMonthDate = new Date(now.getFullYear(), now.getMonth() + 1, 1);
+        const nextMilestoneElem = document.getElementById('nextMilestone');
+        if (nextMilestoneElem) {
+            const monthsNames = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+            nextMilestoneElem.innerText = `${monthsNames[nextMonthDate.getMonth()]}/${nextMonthDate.getFullYear()}`;
+        }
+    }
+    
+    function updateBirthdayHint() {
+        const today = new Date();
+        const currentYear = today.getFullYear();
+        let birthday = new Date(currentYear, 3, 18);
+        if (today > birthday) birthday = new Date(currentYear + 1, 3, 18);
+        const diffDays = Math.ceil((birthday - today) / (1000 * 60 * 60 * 24));
+        const badgeElements = document.querySelectorAll('.date-chip');
+        if (badgeElements.length > 0) {
+            if (diffDays === 0) badgeElements[0].innerHTML = `aniversário hoje · 18 de abril`;
+            else badgeElements[0].innerHTML = `aniversário em ${diffDays} dias · 18 abril`;
+        }
+    }
+    
+    window.uploadImage = function(num) {
+        const input = document.createElement('input');
+        input.type = 'file';
+        input.accept = 'image/jpeg, image/png, image/jpg, image/webp';
+        input.onchange = function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    const imgElement = document.getElementById(`img${num}`);
+                    const frame = document.getElementById(`frame${num}`);
+                    const placeholder = frame.querySelector('.placeholder-icon');
+                    
+                    imgElement.src = event.target.result;
+                    imgElement.style.display = 'block';
+                    if (placeholder) placeholder.style.display = 'none';
+                    
+                    localStorage.setItem(`photo_${num}_data`, event.target.result);
+                    localStorage.setItem(`photo_${num}_loaded`, 'true');
+                };
+                reader.readAsDataURL(file);
+            }
+        };
+        input.click();
+    };
+    
+    function loadSavedImages() {
+        for (let i = 1; i <= 8; i++) {
+            const savedData = localStorage.getItem(`photo_${i}_data`);
+            const imgElement = document.getElementById(`img${i}`);
+            const frame = document.getElementById(`frame${i}`);
+            const placeholder = frame.querySelector('.placeholder-icon');
+            
+            if (savedData) {
+                imgElement.src = savedData;
+                imgElement.style.display = 'block';
+                if (placeholder) placeholder.style.display = 'none';
+            }
+        }
+    }
+    
+    // CARD INTERATIVO
+    const secretCard = document.getElementById('secretCard');
+    const secretMessage = document.getElementById('secretMessage');
+    
+    secretCard.addEventListener('click', function() {
+        secretMessage.classList.toggle('show');
+    });
+    
+    const photoCards = document.querySelectorAll('.photo-card');
+    photoCards.forEach(card => {
+        card.addEventListener('click', (e) => {
+            if (e.target.classList && e.target.classList.contains('upload-btn')) return;
+            card.style.transform = 'scale(0.98)';
+            setTimeout(() => { card.style.transform = ''; }, 150);
+        });
+    });
+    
+    updateRelationshipCounter();
+    updateBirthdayHint();
+    setInterval(updateRelationshipCounter, 1000);
+    setInterval(updateBirthdayHint, 60000);
+    
+    loadSavedImages();
+</script>
+</body>
+</html>
